@@ -1,0 +1,8 @@
+{
+  "name": "@fixture/api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node --check server.js", "start": "node server.js --port 8080" },
+  "dependencies": { "@fixture/greeting": "workspace:*" }
+}
